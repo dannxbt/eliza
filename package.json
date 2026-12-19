@@ -90,7 +90,7 @@
     "better-sqlite3": "11.2.1",
     "bignumber": "1.1.0",
     "bignumber.js": "9.1.2",
-    "body-parser": "1.20.3",
+    "body-parser": "1.20.9",
     "capsolver-npm": "2.0.2",
     "cldr-segmentation": "2.2.1",
     "command-exists": "1.2.9",
