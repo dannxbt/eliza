@@ -75,7 +75,7 @@
     "@echogarden/espeak-ng-emscripten": "0.1.2",
     "@echogarden/kissfft-wasm": "0.1.1",
     "@echogarden/speex-resampler-wasm": "0.1.1",
-    "@huggingface/transformers": "^3.0.0-alpha.14",
+    "@huggingface/transformers": "^4.3.2",
     "@opendocsg/pdf2md": "0.1.31",
     "@solana/spl-token": "^0.4.9",
     "@solana/web3.js": "^1.95.4",
@@ -158,7 +158,7 @@
     "sharp": "^0.33.5"
   },
   "optionalDependencies": {
-    "sharp": "0.33.5",
+    "sharp": "0.35.6",
     "sqlite-vss-darwin-arm64": "0.1.2",
     "sqlite-vss-darwin-x64": "0.1.2",
     "sqlite-vss-linux-arm64": "^0.1.2",
